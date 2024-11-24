@@ -19,21 +19,6 @@ Minecraft build plugin, Expert-Build Documentation
 </p>
 
 ------------------
-# News
-
--> * [New Patter, click here](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Pattern)
-
--> * [New command /areatimer, click here](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Brush)
-
--> * [New brush Clipboard3D, click here](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Brush)
-
--> * [New command /painting, click here](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Commands)
-
--> * [Update the clipboard brush, with new functionality, click here](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Brush)
-
--> * [New inventory, open with left click using honeycomb ! click here](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Inventory)
-
-------------------
 
 # Supported_Versions
 
@@ -43,23 +28,6 @@ Minecraft build plugin, Expert-Build Documentation
 | 1.19.x     | :white_check_mark: |
 | 1.20.x     | :white_check_mark: |
 | 1.21.x     | :white_check_mark: |
-
-------------------
-# Summary
-
-* [**INSTALLATION**](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Installation)
-
-* [**COMMANDS**](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Commands)
-
-* [**BRUSH**](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Brush)
-
-* [**INVENTORY**](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Inventory)
-
-* [**MASK**](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Mask)
-
-* [**CONFIGURATION**](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Configuration)
-
-* [**PERMISSION**](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Permission)
 
 ------------------
 
