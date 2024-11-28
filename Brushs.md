@@ -26,9 +26,9 @@ Permission : *permission : exp.brush.clipboard*
 
 Command : \
 `/fw clipboard add [cliboards name] [Flag]` -> Add the clipboard to the list. \
-`/fw clipboard remove [cliboards name]` &emsp; -> removes the clipboard from the clipboard list. \
-`/fw clipboard clear` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -> Removes all clipboards from the list. \
-`/fw clipboard autoRotate`                  -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard. \
+`/fw clipboard remove [cliboards name]` &emsp; &nbsp; -> removes the clipboard from the clipboard list. \
+`/fw clipboard clear` &emsp; &emsp; &emsp; -> Removes all clipboards from the list. \
+`/fw clipboard autoRotate` &emsp; &emsp; &emsp; -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard. \
 
 The brush allows you to save multiple clipboards in the tool and place them on the ground quickly and randomly.
 
