@@ -58,9 +58,9 @@ Command : \
 
 The brush allows you to save multiple clipboards in the tool and place them on the ground quickly and randomly.
 
-Flags : 
+Flags : \
 &emsp; -a : paste the clipboard ignoring air blocks \
 &emsp; -e : copy the entity in the clipboard \
-&emsp;-b : copy the biome in the clipboard \
+&emsp; -b : copy the biome in the clipboard \
 &emsp; -c : set the center of the selection as the origin point of the clipboard 
 
