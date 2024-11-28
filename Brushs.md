@@ -20,9 +20,9 @@ Disables the brush
 
 Command : \
 `/fw <radius>` \
-`/fw radius <radius>` \
+`/fw radius <radius>`
 
-set a new brush radius \
+set a new brush radius
 
 
 ## Shape
@@ -30,7 +30,7 @@ set a new brush radius \
 Command : \
 `/fw shape <shape>` -> (sphere, cube)
 
-Changes the shape of the brush \
+Changes the shape of the brush
 
 
 ## CLipboard3D
@@ -51,10 +51,10 @@ the brush places the clipboard according to the player's viewing angle.
 Permission : *permission : exp.brush.clipboard*
 
 Command : \
-`/fw clipboard add [cliboards name] [Flag]` -> Add the clipboard to the list. \
-`/fw clipboard remove [cliboards name]` &emsp; &nbsp; -> removes the clipboard from the clipboard list. \
-`/fw clipboard clear` &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; -> Removes all clipboards from the list. \
-`/fw clipboard autoRotate` &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard. \
+`/fw clipboard add [cliboards name] [Flag]` -> Add the clipboard to the list \
+`/fw clipboard remove [cliboards name]` &emsp; &nbsp; -> removes the clipboard from the clipboard list \
+`/fw clipboard clear` &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; -> Removes all clipboards from the list \
+`/fw clipboard autoRotate` &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard \
 
 The brush allows you to save multiple clipboards in the tool and place them on the ground quickly and randomly.
 
