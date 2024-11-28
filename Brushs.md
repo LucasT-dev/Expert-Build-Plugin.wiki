@@ -6,13 +6,31 @@
 > The spectral arrow and clayball tools can be modified in the config file
 >
 
+## None
+
+Permission : `exp.brush.none`
+
+Command : \
+`/fw none`
+
+Disables the brush
+
+
+## Radius
+
+Command : \
+`/fw <radius>` \
+`/fw radius <radius>` \
+
+set a new brush radius
 
 
 ## CLipboard3D
 
 Permission : `exp.brush.clipboard3d`
 
-Command : `/fw clipboard3d`
+Command : \
+`/fw clipboard3d`
 
 Create a clipboard in the tool,
 the brush places the clipboard according to the player's viewing angle.
