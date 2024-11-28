@@ -83,3 +83,6 @@ Command : \
 `/fw 2dcube <pattern> <width>`
 
 Places a cube with a rotation on the Y axis that corresponds to the player's viewing angle
+
+<img src="https://imgur.com/EqbP1cz.png" title="Image_1" alt="deco">
+
