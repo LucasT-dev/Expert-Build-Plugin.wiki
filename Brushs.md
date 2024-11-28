@@ -22,3 +22,18 @@ the brush places the clipboard according to the player's viewing angle.
 
 ## CLipboard
 
+Permission : *permission : exp.brush.clipboard*
+
+Command : */fw clipboard add [cliboards name] [Flag]* -> Add the clipboard to the list
+*/fw clipboard remove [cliboards name]* -> removes the clipboard from the clipboard list
+*/fw clipboard clear* -> Removes all clipboards from the list
+*/fw clipboard autoRotate* -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard
+
+The brush allows you to save multiple clipboards in the tool and place them on the ground quickly and randomly.
+
+Flags : 
+  -a : paste the clipboard ignoring air blocks
+  -e : copy the entity in the clipboard
+  -b : copy the biome in the clipboard
+  -c : set the center of the selection as the origin point of the clipboard 
+
