@@ -6,7 +6,7 @@
 > The spectral arrow and clayball tools can be modified in the config file
 >
 
-/
+//
 
 ## CLipboard3D
 
