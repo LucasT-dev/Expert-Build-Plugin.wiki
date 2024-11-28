@@ -24,7 +24,8 @@ the brush places the clipboard according to the player's viewing angle.
 
 Permission : *permission : exp.brush.clipboard*
 
-Command : `/fw clipboard add [cliboards name] [Flag]` -> Add the clipboard to the list
+Command : 
+`/fw clipboard add [cliboards name] [Flag]` -> Add the clipboard to the list
 `/fw clipboard remove [cliboards name]` -> removes the clipboard from the clipboard list
 `/fw clipboard clear` -> Removes all clipboards from the list
 `/fw clipboard autoRotate` -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard
