@@ -26,7 +26,7 @@ Permission : *permission : exp.brush.clipboard*
 
 Command : 
 `/fw clipboard add [cliboards name] [Flag]` -> Add the clipboard to the list. \
-`/fw clipboard remove [cliboards name]` (4x&nbsp;) -> removes the clipboard from the clipboard list. \
+`/fw clipboard remove [cliboards name]` &nbsp; -> removes the clipboard from the clipboard list. \
 `/fw clipboard clear`                       -> Removes all clipboards from the list. \
 `/fw clipboard autoRotate`                  -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard. \
 
