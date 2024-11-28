@@ -22,7 +22,7 @@ Command : \
 `/fw <radius>` \
 `/fw radius <radius>` \
 
-set a new brush radius
+set a new brush radius \
 
 
 ## Shape
@@ -30,7 +30,7 @@ set a new brush radius
 Command : \
 `/fw shape <shape>` -> (sphere, cube)
 
-Changes the shape of the brush
+Changes the shape of the brush \
 
 
 ## CLipboard3D
