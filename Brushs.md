@@ -1,9 +1,9 @@
-# Brush
+## General brush
 >
-> test
+> All brushes use 3 tools which are by default:
+> the *honeycomb* 🍯 , the *clayball*, and the *spectral_arrow*
 >
->
->
+> The spectral arrow and clayball tools can be modified in the config file
 >
 
 
