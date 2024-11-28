@@ -25,6 +25,14 @@ Command : \
 set a new brush radius
 
 
+## Shape
+
+Command : \
+`/fw shape <shape>` -> (sphere, cube)
+
+Changes the shape of the brush
+
+
 ## CLipboard3D
 
 Permission : `exp.brush.clipboard3d`
