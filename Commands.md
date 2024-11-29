@@ -8,8 +8,8 @@ permission `exp.command.build` \
 Aliases : `exp`
 
 Commande : \
-/expbuild info -> send message with plugin version, discord and wiki link
-/expbuild reload -> reload config file and lang file
+/expbuild info -> send message with plugin version, discord and wiki link \
+/expbuild reload -> reload config file and lang file \
 
 
 ## Timelapse
