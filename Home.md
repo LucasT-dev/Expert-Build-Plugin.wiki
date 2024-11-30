@@ -28,7 +28,7 @@
 > > 1.18.x / 1.19.x / 1.20.x / 1.21.x
 > >
 
-> # Permission
+> ## Permission
 >
 > For the player to use the plugin tools, it is necessary to give him permission: exp.register \
 > This will allow him to create a “BrushBuilder” profile for him.
@@ -42,7 +42,7 @@
 > >   
 > >     
 
-
+------------------------------------------------------------------------------
 # Usage
 
 ## Commands
