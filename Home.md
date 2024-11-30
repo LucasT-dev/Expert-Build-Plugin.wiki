@@ -19,8 +19,8 @@
 
 > ## General info
 >
-> Depend : FAWE
-> Compatibility : PlotSquared
+> Depend : FAWE \
+> Compatibility : PlotSquared \
 >
 > >
 > > Supported_Versions :
