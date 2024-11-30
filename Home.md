@@ -1,8 +1,9 @@
 # Expert-Build
 Minecraft build plugin, Expert-Build Documentation
 
-<img src="[path/to/image.png](https://imgur.com/1VVyoDD.png)" width="50%">
-
+<p align="center">
+<img src="https://imgur.com/1VVyoDD.png" width="50%">
+</p>
 
 * Latest plugin version : 1.18.1.23
 * Author : Marodeur
