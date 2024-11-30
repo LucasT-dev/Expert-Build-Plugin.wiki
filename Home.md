@@ -9,13 +9,13 @@
 >
 > [Latest version](https://modrinth.com/plugin/expert-build)
 >
-> \
+> 
 
 > ## Discord
 >
 >[Latest version](https://discord.gg/R2q8HuzSmM)
 >
-> \
+> 
 
 * Latest plugin version : 1.18.1.23
 * Author : Marodeur
