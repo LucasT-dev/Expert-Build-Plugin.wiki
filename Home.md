@@ -5,9 +5,9 @@
 </p>
 
 
-> # DOWNLOAD LATEST VERSION 
+> DOWNLOAD
 >
-> https://modrinth.com/plugin/expert-build
+> [Latest version](https://modrinth.com/plugin/expert-build)
 >
 
 
