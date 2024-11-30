@@ -5,18 +5,24 @@
 </p>
 
 
-> DOWNLOAD
+> ## DOWNLOAD
 >
 > [Latest version](https://modrinth.com/plugin/expert-build)
 >
+> \
 
+> ## Discord
+>
+>[Latest version](https://discord.gg/R2q8HuzSmM)
+>
+> \
 
 * Latest plugin version : 1.18.1.23
 * Author : Marodeur
 * Contributor : Lison, Cancri
 * Depend : FAWE
 * Compatibility : PlotSquared
-* [Supported Minecraft version : 1.18, 1.19, 1.20, 1.21 ](https://github.com/LucasT-dev/Expert-Build-Plugin/tree/master#Supported_Versions)
+
 
 
 ![LatestVersion](https://img.shields.io/badge/Discord_:-marodeur-purple)  
