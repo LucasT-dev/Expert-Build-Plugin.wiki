@@ -1,9 +1,15 @@
 # Expert-Build
-Minecraft build plugin, Expert-Build Documentation
 
 <p align="center">
 <img src="https://imgur.com/1VVyoDD.png" width="30%">
 </p>
+
+
+> # DOWNLOAD LATEST VERSION 
+>
+> https://modrinth.com/plugin/expert-build
+>
+
 
 * Latest plugin version : 1.18.1.23
 * Author : Marodeur
