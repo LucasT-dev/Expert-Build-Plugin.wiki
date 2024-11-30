@@ -1,3 +1,7 @@
 ## Mask
 
+## Stripped
+
+
+
 ## Onground
