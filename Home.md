@@ -1,7 +1,7 @@
 # Expert-Build
 Minecraft build plugin, Expert-Build Documentation
 
-![exp icon](https://imgur.com/1VVyoDD.png)
+![exp icon](https://imgur.com/1VVyoDD.png =100x20)
 
 * Latest plugin version : 1.18.1.23
 * Author : Marodeur
