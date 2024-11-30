@@ -7,13 +7,13 @@
 
 > ## DOWNLOAD
 >
-> [Latest version](https://modrinth.com/plugin/expert-build)
+> [Latest version](https://modrinth.com/plugin/expert-build) \
 >
 > 
 
 > ## Discord
 >
->[Latest version](https://discord.gg/R2q8HuzSmM)
+> [Join discord](https://discord.gg/R2q8HuzSmM) \
 >
 > 
 
