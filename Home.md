@@ -7,14 +7,14 @@
 
 > ## DOWNLOAD
 >
-> [Latest version](https://modrinth.com/plugin/expert-build) \
->
-> 
+> [Latest version](https://modrinth.com/plugin/expert-build)
+>  
+>  
 
 > ## Discord
 >
-> [Join discord](https://discord.gg/R2q8HuzSmM) \
->
+> [Join discord](https://discord.gg/R2q8HuzSmM)
+> 
 > 
 
 * Latest plugin version : 1.18.1.23
