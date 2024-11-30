@@ -17,33 +17,16 @@
 > 
 > 
 
-* Latest plugin version : 1.18.1.23
-* Author : Marodeur
-* Contributor : Lison, Cancri
-* Depend : FAWE
-* Compatibility : PlotSquared
-
-
-
-![LatestVersion](https://img.shields.io/badge/Discord_:-marodeur-purple)  
-[![Spigot](https://img.shields.io/badge/Download-Expert_Build-purple)](https://www.spigotmc.org/resources/expert-build.110059/)
-![LatestVersion](https://img.shields.io/badge/Latest_Version-1.18.1.23-purple)
-
-------------------
-<p align="center">
-<img src="https://imgur.com/h5NrDR2.png" title="Image_1" alt="deco">
-</p>
-
-------------------
-
-# Supported_Versions
-
-| Mc Version | Supported          |
-|------------|--------------------|
-| 1.18.x     | :white_check_mark: |
-| 1.19.x     | :white_check_mark: |
-| 1.20.x     | :white_check_mark: |
-| 1.21.x     | :white_check_mark: |
+> ## General info
+>
+> Depend : FAWE
+> Compatibility : PlotSquared
+>
+> >
+> > Supported_Versions :
+> >
+> > 1.18.x / 1.19.x / 1.20.x / 1.21.x
+> >
 
 ------------------
 
