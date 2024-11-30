@@ -2,7 +2,7 @@
 Minecraft build plugin, Expert-Build Documentation
 
 <p align="center">
-<img src="https://imgur.com/1VVyoDD.png" width="70%">
+<img src="https://imgur.com/1VVyoDD.png" width="30%">
 </p>
 
 * Latest plugin version : 1.18.1.23
