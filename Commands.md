@@ -19,8 +19,8 @@ Permission : `exp.command.timelapse`
 Commande : `/timelapse <start/stop/resume> [block/tick] [shape destroy block] [mask]`
 
 Example : \
-/timelapse start 5 cylinder stone -> deconstructs the build with a cylinder effect removing 5 blocks per tick \
-/timelapse stop -> stop deconstruction
+`/timelapse start 5 cylinder stone` -> deconstructs the build with a cylinder effect removing 5 blocks per tick \
+`/timelapse stop -> stop deconstruction`
 
 Possible deconstruction form : \
 creasing, diagonal, random_diagonal, cylinder, spiral, inverse_diagonal, inverse_cylinder, inverse_spiral, random
