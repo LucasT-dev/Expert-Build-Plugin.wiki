@@ -45,3 +45,6 @@ Or charge a commission for the time spent on it !
 
 Permission : `exp.command.convertslab`
 
+Command : `convertslab`
+
+This command converts double slabs to blocks.
