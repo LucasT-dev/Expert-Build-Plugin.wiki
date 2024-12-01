@@ -25,20 +25,21 @@ Example : \
 Possible deconstruction form : \
 creasing, diagonal, random_diagonal, cylinder, spiral, inverse_diagonal, inverse_cylinder, inverse_spiral, random
 
-<p align="center">
-<img src="https://imgur.com/hEbwdTC.gif" title="Image_1" alt="deco" width="30%">
-</p>
-
-![Alt Text](https://imgur.com/YQ1KnDv.gif)
-
-
-![Imgur Image](https://imgur.com/YQ1KnDv.gif)
-
 ## AreaTimer
 
 Permission : `exp.command.areatimer`
 
+Command : `/areatimer <create/delete/info/stop/resume> <area_name>`
 
+This command allows you to define a zone using a WE selection.
+Then the plugin will count the time you spend in this zone.
+
+This can be very practical when you want to estimate the time spent on a project,
+Or charge a commission for the time spent on it !
+
+Example : ```/areatimer create my_new_project```, ```/areatimer info my_new_project```
+
+<img src="https://imgur.com/e3KSKvK.png" title="Image_1" alt="deco" width="50%>
 
 ## Convertslab
 
