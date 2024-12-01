@@ -5,19 +5,19 @@
 </p>
 
 
-> ## Download
+## Download
 >
 > [Latest version](https://modrinth.com/plugin/expert-build)
 >  
 >  
 
-> ## Discord
+## Discord
 >
 > [Join discord](https://discord.gg/R2q8HuzSmM)
 > 
 > 
 
-> ## General info
+## General info
 >
 > Depend : FAWE \
 > Compatibility : PlotSquared 
@@ -28,7 +28,7 @@
 > > 1.18.x / 1.19.x / 1.20.x / 1.21.x
 > >
 
-> ## Permission
+## Permission
 >
 > For the player to use the plugin tools, it is necessary to give him permission: exp.register \
 > This will allow him to create a “BrushBuilder” profile for him.
