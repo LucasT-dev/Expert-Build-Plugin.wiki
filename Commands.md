@@ -39,7 +39,7 @@ Or charge a commission for the time spent on it !
 
 Example : ```/areatimer create my_new_project```, ```/areatimer info my_new_project```
 
-<img src="https://imgur.com/e3KSKvK.png" title="Image_1" alt="deco" width="50%>
+<img src="https://imgur.com/e3KSKvK.png" title="Image_1" alt="deco" width="50%">
 
 ## Convertslab
 
