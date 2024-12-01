@@ -32,6 +32,8 @@ creasing, diagonal, random_diagonal, cylinder, spiral, inverse_diagonal, inverse
 ![Alt Text](https://imgur.com/hEbwdTC.gif)
 
 
+![Imgur Image](https://imgur.com/hEbwdTC.gif)
+
 ## AreaTimer
 
 Permission : `exp.command.areatimer`
