@@ -26,7 +26,7 @@ Possible deconstruction form : \
 creasing, diagonal, random_diagonal, cylinder, spiral, inverse_diagonal, inverse_cylinder, inverse_spiral, random
 
 <p align="center">
-<img src="https://imgur.com/tvEs9Bj.gif" title="Image_1" alt="deco" width="30%">
+<img src="https://imgur.com/hEbwdTC.gif" title="Image_1" alt="deco" width="30%">
 </p>
 
 ## AreaTimer
