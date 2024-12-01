@@ -25,12 +25,12 @@ Example : \
 Possible deconstruction form : \
 creasing, diagonal, random_diagonal, cylinder, spiral, inverse_diagonal, inverse_cylinder, inverse_spiral, random
 
-![Alt Text](https://imgur.com/Ci0UZj4.gif)
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 
 test
 
 <p align="center">
-<img src="https://imgur.com/Ci0UZj4.gif" title="Image_1" alt="deco" width="30%">
+<img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" title="Image_1" alt="deco" width="30%">
 </p>
 
 ## AreaTimer
