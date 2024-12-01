@@ -31,13 +31,13 @@ Permission : `exp.command.areatimer`
 
 Command : `/areatimer <create/delete/info/stop/resume> <area_name>`
 
+Example : ```/areatimer create my_new_project```, ```/areatimer info my_new_project```
+
 This command allows you to define a zone using a WE selection.
 Then the plugin will count the time you spend in this zone.
 
 This can be very practical when you want to estimate the time spent on a project,
 Or charge a commission for the time spent on it !
-
-Example : ```/areatimer create my_new_project```, ```/areatimer info my_new_project```
 
 <img src="https://imgur.com/e3KSKvK.png" title="Image_1" alt="deco" width="50%">
 
