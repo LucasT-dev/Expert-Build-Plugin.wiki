@@ -86,3 +86,34 @@ Places a cube with a rotation on the Y axis that corresponds to the player's vie
 
 <img src="https://imgur.com/EqbP1cz.png" title="Image_1" alt="deco" width="30%">
 
+## Erode 
+
+Alises : `e`
+
+Permission : `exp.brush.erode`
+
+Command : \
+`/fw e <lift, melt, fill, smooth, floatclean> [radius]`
+
+Voxelsniper terraforming brush updated for recent versions
+
+Example : \
+`/fw e melt`
+`/fw e lift 3`
+
+## ErodeBlend 
+
+Alises : `eb`
+
+Permission : `exp.brush.erode`
+
+Command : \
+`/fw e <lift, melt, fill, smooth, floatclean> [radius]`
+
+Voxelsniper terraforming brush updated for recent versions
+
+Example : \
+`/fw eb melt`
+`/fw eb lift 5`
+
+
