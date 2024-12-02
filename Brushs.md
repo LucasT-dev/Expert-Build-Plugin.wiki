@@ -108,7 +108,7 @@ Alises : `eb`
 Permission : `exp.brush.erode`
 
 Command : \
-`/fw e <lift, melt, fill, smooth, floatclean> [radius]`
+`/fw eb <lift, melt, fill, smooth, floatclean> [radius]`
 
 Voxelsniper terraforming brush updated for recent versions
 
