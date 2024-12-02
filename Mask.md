@@ -2,7 +2,7 @@
 
 ## Stripped
 
-`#stripped`
+`##stripped`
 
 Mask all blocks of type stripped
 
