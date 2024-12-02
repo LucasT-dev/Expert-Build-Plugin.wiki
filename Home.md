@@ -38,7 +38,7 @@
 > > `exp.selection` -> for using on-the-fly selection \
 > > `exp.command.*` -> Allows to give permission to all commands \
 > > `exp.brush.*` -> Allows to use all brushes \
-> > `exp.gui.*` -> Allows the use of the gui \
+> > `exp.gui.*` -> Allows the use the gui
 > >   
 > >     
 
