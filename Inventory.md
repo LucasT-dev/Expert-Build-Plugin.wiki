@@ -13,7 +13,7 @@ This inventory allows you to create tunics simply according to your desires and 
 Click or shift click on the dyes to change the colors of the tunics, \
 Click on the tunic to be able to put it in your inventory
 
-<img src="https://imgur.com/dYKMPAX.png" title="Image_1" alt="deco" width="50%">
+<img src="https://imgur.com/dYKMPAX.png" title="Image_1" alt="deco" width="30%">
 
 
 
