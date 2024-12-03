@@ -6,6 +6,11 @@
 > The spectral arrow and clayball tools can be modified in the config file
 >
 
+>
+> Right click with terraforming tools allows you to apply the brush \
+> /!\ Left click allows you to put a gmask corresponding to the block you click on
+>
+
 ## None
 
 Permission : `exp.brush.none`
