@@ -23,14 +23,14 @@ Permission : `exp.gui.orga`
 
 By default the switch is on the BARRIER_BLOCK > in mode: Activation / deactivation of members
 
-<img src="https://imgur.com/X72XXhK.png" title="Image_1" alt="deco" width="50%">
+<img src="https://imgur.com/X72XXhK.png" title="Image_1" alt="deco" width="30%">
 
 This allows you to choose to deactivate / activate certain body parts (by default all parts are activated)
 
 By clicking on the X head (Switch to X) you can modify the pitch of each member of the organic,
 and you can do the same thing by clicking on the Y head, which will change the yaw of the members of the organic
 
-<img src="https://imgur.com/sQmFi4w.png" title="Image_1" alt="deco" width="50%">
+<img src="https://imgur.com/sQmFi4w.png" title="Image_1" alt="deco" width="30%">
 
 Now you are ready to pregenerate your organic, by clicking on the first ARMOR_STAND.
 Of course you can modify the direction of the members at any time and see the modification live!!!
