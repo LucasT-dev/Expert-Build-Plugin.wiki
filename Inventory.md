@@ -1,10 +1,12 @@
-# Inventory
+## Inventory
 
 >
 > To open inventory, left click with honeycomb 🍯 
 >
 
-# Leather
+## Leather
+
+Permission : `exp.gui.leather`
 
 This inventory allows you to create tunics simply according to your desires and your colors,
 
@@ -13,7 +15,13 @@ Click on the tunic to be able to put it in your inventory
 
 <img src="https://imgur.com/bU2Ht53.png" title="Image_1" alt="deco" width="50%">
 
-# Organic generator
+## Organic generator
+
+Permission : `exp.gui.orga`
 
 
-# Flower Brush
+
+## Flower Brush
+
+Permission : `exp.gui.flower`
+
