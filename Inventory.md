@@ -55,11 +55,11 @@ By clicking on the yellow flags, you can modify the properties of the block or t
 
 For example if you want to put the upper part of the rose_bush, or modify (upper / lower / double) the slabs, or put persistent leaves, or choose the number of candles to put...
 
-<img src="https://imgur.com/JQIa1ae.png" title="Image_1" alt="deco"width="30%">
+<img src="https://imgur.com/JQIa1ae.png" title="Image_1" alt="deco" width="30%">
 
 By clicking on the black_glass present above, you can modify the quantity of the item in the brush
 
-<img src="https://imgur.com/t9vDEjm.png" title="Image_1" alt="deco"width="30%">
+<img src="https://imgur.com/t9vDEjm.png" title="Image_1" alt="deco" width="30%">
 
 Clicking on the bottle modifies the amount of air present in the brush,
 
@@ -67,7 +67,3 @@ Clicking on the bottle modifies the amount of air present in the brush,
 
 Finally, don't forget to click on the honeycomb to activate the brush;
 You can now apply your brush by right-clicking with the honeycomb
-
-And press a second time on the honeycomb to deactivate the brush
-
-<img src="https://imgur.com/i350PM5.png" title="Image_1" alt="deco">
