@@ -48,7 +48,7 @@ Command : \
 Create a clipboard in the tool,
 the brush places the clipboard according to the player's viewing angle.
 
-<img src="https://imgur.com/undefined.png" title="Image_1" alt="deco" width="50%">
+<img src="https://imgur.com/WM8ZaWL.png" title="Image_1" alt="deco" width="50%">
 
 
 ## CLipboard
