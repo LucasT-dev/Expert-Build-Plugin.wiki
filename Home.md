@@ -33,6 +33,8 @@
 > For the player to use the plugin tools, it is necessary to give him permission: `exp.register` \
 > This will allow him to create a “BrushBuilder” profile for him.
 >
+> For brush permissions, it is necessary to give permission to execute the brush command as well as permission to apply the brush!
+>
 > Then the permissions are divided into categories:
 >
 > > `exp.selection.*` -> for using on-the-fly selection \
