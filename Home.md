@@ -42,6 +42,12 @@
 > > `exp.brush.*` -> Allows to use all brushes \
 > > `exp.gui.*` -> Allows the use the gui
 > >   
-> >     
+> >
+
+## Other
+
+>
+> Demo video : https://www.youtube.com/watch?v=TqSYVw_ObWY
+>
 
 ------------------------------------------------------------------------------
