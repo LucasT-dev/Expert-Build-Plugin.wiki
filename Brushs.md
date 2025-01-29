@@ -61,7 +61,7 @@ Command : \
 `/fw clipboard clear` &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; -> Removes all clipboards from the list \
 `/fw clipboard autoRotate` &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; -> performs a random rotation (0°, 90°, 180°, 270°) on the clipboard \
 `/fw clipboard save <clipboard folder> [free acces]` -> Save clipboards to a folder to allow reuse later \
-`/fw clipboard load <clipboard folder>` -> Load clipboards saved in brush
+`/fw clipboard load <clipboard folder>` &emsp; -> Load clipboards saved in brush
 
 
 The brush allows you to save multiple clipboards in the tool and place them on the ground quickly and randomly.
@@ -73,7 +73,7 @@ The brush allows you to save multiple clipboards in the tool and place them on t
 &emsp; **-c** : set the center of the selection as the origin point of the clipboard
 
 **FreeAcces :** \
-&emsp; **true** : allows other players to use the clipboard file \
+&emsp; **true** : allows other players to use the clipboard file 
 
 ## Cube 
 
