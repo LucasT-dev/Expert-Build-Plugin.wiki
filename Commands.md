@@ -23,7 +23,7 @@ Example : \
 `/timelapse stop` -> stop deconstruction
 
 Possible deconstruction form : \
-creasing, diagonal, random_diagonal, cylinder, spiral, inverse_diagonal, inverse_cylinder, inverse_spiral, random
+creasing, diagonal, random_diagonal, cylinder, spiral, random, circle, square_sweep, inverse_diagonal, inverse_cylinder, inverse_spiral, random
 
 ## AreaTimer
 
