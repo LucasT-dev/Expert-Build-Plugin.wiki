@@ -16,7 +16,7 @@ Commande : \
 
 Permission : `exp.command.timelapse`
 
-Commande : `/timelapse <start/stop/resume> [block/tick] [shape destroy block] [mask]`
+Commande : `/timelapse <start/stop> [block/tick] [shape destroy block] [mask]`
 
 Example : \
 `/timelapse start 5 cylinder stone` -> deconstructs the build with a cylinder effect removing 5 blocks per tick \
